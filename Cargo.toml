@@ -1,6 +1,6 @@
 [package]
 name = "tauri-plugin-purchases"
-version = "0.2.1"
+version = "0.2.2"
 authors = ["spicavi <avisaksham@gmail.com>"]
 license = "MIT"
 description = "In-app subscriptions and purchases for Tauri 2 apps — StoreKit 2 on iOS, Google Play Billing on Android."
@@ -12,6 +12,8 @@ repository = "https://github.com/spicavi/tauri-plugin-purchases"
 keywords = ["tauri", "tauri-plugin", "storekit", "iap", "subscriptions"]
 categories = ["api-bindings"]
 exclude = [
+  "/.github",
+  "/docs",
   "/examples",
   "/dist-js",
   "/guest-js",
