@@ -5,7 +5,8 @@ plugins {
 
 android {
     namespace = "app.tauri.purchases"
-    compileSdk = 34
+    // At least what Tauri's own Android library compiles against.
+    compileSdk = 36
 
     defaultConfig {
         minSdk = 24
@@ -37,9 +38,7 @@ android {
 
 dependencies {
     implementation(project(":tauri-android"))
-    // Play Billing 8.x: last major that keeps consumers on compileSdk 34
-    // (9.x forces 35); supported into 2027 and brings
-    // enableAutoServiceReconnection().
+    // 8.x brings enableAutoServiceReconnection(); supported into 2027.
     implementation("com.android.billingclient:billing-ktx:8.3.0")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.8.1")
 }
