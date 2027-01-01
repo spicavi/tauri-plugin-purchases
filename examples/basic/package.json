@@ -1,0 +1,22 @@
+{
+  "name": "purchases-example",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "check-types": "tsc --noEmit",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@spicavi/tauri-plugin-purchases": "link:../..",
+    "@tauri-apps/api": "^2.10.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.10.0",
+    "@types/node": "^24.0.0",
+    "typescript": "^5.3.3",
+    "vite": "^8.0.0"
+  }
+}

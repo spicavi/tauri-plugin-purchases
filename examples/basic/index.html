@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta
+			name="viewport"
+			content="width=device-width, initial-scale=1, viewport-fit=cover"
+		/>
+		<title>Purchases example</title>
+		<link rel="stylesheet" href="/src/style.css" />
+	</head>
+	<body>
+		<main>
+			<svg viewBox="0 0 402 300" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A robin singing on a branch">
+				<circle cx="300" cy="120" r="74" class="sun" />
+				<path d="M-10 262C90 236 210 268 420 226v16C220 284 90 252-10 280Z" class="branch" />
+				<path d="M300 246c22-34 52-38 78-34-10 28-40 44-78 34Z" class="leaf" />
+				<path d="M62 254c-26-20-52-20-66-12 12 22 40 26 66 12Z" class="leaf" />
+				<path d="M92 226 20 268l10 12 84-28Z" class="wing" />
+				<path d="M84 222c0-58 34-92 74-104 6-34 32-54 62-54 32 0 54 24 54 54 0 74-40 134-112 134-44 0-78-8-78-30Z" class="back" />
+				<path d="M222 74c30 0 50 20 50 46 0 72-38 130-104 130-14-34 4-66 24-88 14-16 8-32 6-48-2-22 8-40 24-40Z" class="breast" />
+				<path d="M168 250c40 0 68-22 86-56-24 22-58 24-84 20-4 12-6 24-2 36Z" class="belly" />
+				<path d="M96 222c8-44 40-70 78-72 4 44-20 82-78 72Z" class="wing" />
+				<path d="M270 100l34-14-28 30ZM270 114l30 14-34 2Z" class="beak" />
+				<circle cx="236" cy="104" r="8" class="eye" />
+				<circle cx="239" cy="101" r="2.5" class="glint" />
+				<path d="M164 250v16M184 250v14" class="legs" />
+				<path d="M326 84q14 18 0 40M344 70q24 34 0 68" class="song" />
+			</svg>
+
+			<section id="offer">
+				<h1 id="headline">Know every bird by its song</h1>
+				<p id="status" role="status">Songbird Plus names what you hear, even offline.</p>
+				<div id="products" role="radiogroup" aria-label="Plans"></div>
+				<button id="buy" class="primary" disabled>Loading…</button>
+				<nav>
+					<button id="restore">Restore purchases</button>
+					<button id="manage">Manage subscription</button>
+				</nav>
+			</section>
+
+			<section>
+				<h2>What happened</h2>
+				<ol id="log" aria-live="polite"></ol>
+			</section>
+		</main>
+		<script type="module" src="/src/main.ts"></script>
+	</body>
+</html>
